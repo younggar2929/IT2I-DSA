@@ -1,0 +1,7 @@
+full_name = input("Input Full name: ")
+course_yr_sec = input("Input Course, Yr. & Sec.: ")
+birthday = input("Input Birthday: ")
+motto = input("Input Motto/Motivation in Life: ")
+
+print(f"Hi! I'm {full_name} of {course_yr_sec}. Welcome to Data Structures and Algorithm!")
+print(f"My Birthday is on {birthday}. and my motto/motivation in life is {motto}")
